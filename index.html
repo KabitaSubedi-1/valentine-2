@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine Surprise 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <!-- Music -->
+  <audio id="music" src="song.mp3" preload="auto" loop></audio>
+
+  <!-- Music Button -->
+  <button class="musicBtn" id="musicBtn">🎵 Play Music</button>
+
+  <!-- Main Card -->
+  <main class="wrap">
+    <section class="card" id="card">
+      <div class="topTag">💗 From Kabita</div>
+
+      <h1 class="title">
+        Will you be my <span class="grad">Valentine</span>? 💞
+      </h1>
+
+      <p class="message">
+        I don’t know the perfect words,<br/>
+        but I know this feeling is real.<br/><br/>
+        From the heart,<br/>
+        <strong>— Kabita 🌸</strong>
+      </p>
+
+      <div class="buttons">
+        <button class="btn yes" id="yesBtn">Yes 💕</button>
+        <button class="btn no" id="noBtn">No 🙈</button>
+      </div>
+
+      <p class="hint" id="hintText">Tip: the “No” button is shy 😅</p>
+    </section>
+
+    <!-- Final Screen -->
+    <section class="final hidden" id="final">
+      <h2 class="finalTitle">YAY!!! 💖</h2>
+      <p class="finalMsg">
+        You just made my whole day 🌷<br/>
+        Happy Valentine’s! 🍫💌<br/><br/>
+        Love,<br/>
+        <strong>Kabita</strong>
+      </p>
+
+      <button class="btn again" id="againBtn">Replay ✨</button>
+    </section>
+  </main>
+
+  <!-- Celebration Overlay -->
+  <div class="celebration hidden" id="celebration">
+    <div class="bigHeart">💖</div>
+    <div class="yayText">YAY!!!</div>
+  </div>
+
+  <!-- Incoming Call Screen (Clean) -->
+<div class="call hidden" id="callScreen">
+  <div class="callModal">
+    <div class="callTop">
+      <div class="avatar"></div>
+      <div class="callText">
+        <div class="name">Kabita</div>
+        <div class="status">Incoming call… 💞</div>
+      </div>
+    </div>
+
+    <div class="callActions">
+      <button class="callBtn decline" id="declineBtn">Decline</button>
+      <button class="callBtn accept" id="acceptBtn">Accept</button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
